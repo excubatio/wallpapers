@@ -1,0 +1,19 @@
+name: Feature request
+description: Suggest additions or improvements
+title: "[Enhancement]: "
+labels:
+  - enhancement
+body:
+  - type: markdown
+    attributes:
+      value: >-
+        State **why** and what you are proposing.
+        Read **CONTRIBUTING.md** before submitting.
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposal
+      description: What changes and intended outcome?
+    validations:
+      required: true
