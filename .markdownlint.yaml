@@ -1,0 +1,5 @@
+default: true
+
+# Match the sibling repositories' defaults: prose and tables exceed 80 columns.
+MD013: false
+MD060: false
